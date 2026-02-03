@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodigy Navbar | Premium Navigation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav id="navbar" class="navbar" aria-label="Main Navigation">
+            <div class="container">
+                <div class="logo">
+                    <a href="#" aria-label="Prodigy Home">PRODIGY<span>.</span></a>
+                </div>
+                <button id="mobile-toggle" class="mobile-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="Toggle menu">
+                    <span class="material-icons" aria-hidden="true">menu</span>
+                </button>
+
+                <ul id="primary-menu" class="nav-links" role="menubar">
+                    <li role="none"><a href="#home" class="nav-item" role="menuitem"><span class="material-icons nav-icon" aria-hidden="true">home</span>Home</a></li>
+                    <li role="none"><a href="#about" class="nav-item" role="menuitem"><span class="material-icons nav-icon" aria-hidden="true">info</span>About</a></li>
+                    <li role="none"><a href="#services" class="nav-item" role="menuitem"><span class="material-icons nav-icon" aria-hidden="true">build</span>Services</a></li>
+                    <li role="none"><a href="#portfolio" class="nav-item" role="menuitem"><span class="material-icons nav-icon" aria-hidden="true">folder</span>Portfolio</a></li>
+                    <li role="none"><a href="#blog" class="nav-item" role="menuitem"><span class="material-icons nav-icon" aria-hidden="true">rss_feed</span>Blog</a></li>
+                    <li role="none"><a href="#contact" class="nav-item" role="menuitem"><span class="material-icons nav-icon" aria-hidden="true">mail</span>Contact</a></li>
+                    <li role="none" class="mobile-theme-toggle"><button id="mobile-theme-toggle" class="theme-toggle" aria-pressed="false" title="Toggle theme"><span class="material-icons" id="mobile-theme-icon" aria-hidden="true">dark_mode</span><span class="mobile-theme-label">Theme</span></button></li>
+                </ul>
+
+                <!-- <div class="nav-cta">
+                    <button id="theme-toggle" class="theme-toggle" aria-pressed="false" title="Toggle theme"><span class="material-icons" id="theme-icon" aria-hidden="true">dark_mode</span></button>
+                    <a href="#" class="btn-primary">Get Started</a>
+                </div> -->
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Modern Web Navigation</h1>
+                <p>Experience a seamless, interactive, and beautifully designed fixed menu that adapts to your scroll
+                    journey.</p>
+                <div class="scroll-indicator">
+                    
+                    <div class="arrow"></div>
+                </div>
+                <div class="home-stats">
+                    <p><strong>100+</strong> happy clients</p>
+                    <p><strong>250+</strong> projects shipped</p>
+                    <p><strong>5</strong> team members</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="container">
+                <h2>About This Design</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Semantic HTML</h3>
+                        <p>Built using accessible and meaningful elements for better SEO and assistive technologies.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Fixed Positioning</h3>
+                        <p>The navigation stays locked to the top, providing constant access to site navigation.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Smart Interactivity</h3>
+                        <p>JavaScript monitors scroll position to trigger elegant visual transformations.</p>
+                    </div>
+                </div>
+                <div class="about-extra">
+                    <h3>Mission</h3>
+                    <p>We craft delightful UI experiences that are fast, accessible, and easy to maintain.</p>
+                    <h3>Vision</h3>
+                    <p>To empower teams with reusable components and thoughtful interactions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="content-section accent">
+            <div class="container">
+                <h2>Scroll Interactivity</h2>
+                <p>As you scroll past the first 50 pixels, the menu transitions from transparent to a polished glass
+                    morphism effect, reducing height and enhancing depth with a subtle shadow.</p>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Design Systems</h3>
+                        <p>Component libraries, tokens, and documentation to keep interfaces consistent.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Performance</h3>
+                        <p>Optimized assets and lazy-loading strategies to make pages feel instant.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Accessibility</h3>
+                        <p>WCAG-minded patterns and keyboard-first interactions to include more users.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="content-section">
+            <div class="container">
+                <h2>Visual Excellence</h2>
+                <p>Hover over the navigation items to see subtle micro-animations and color transitions that guide the
+                    user's eye.</p>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Project A</h3>
+                        <p>A responsive dashboard design for analytics and insights.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Project B</h3>
+                        <p>A marketing site with strong brand-focused visuals and animations.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Project C</h3>
+                        <p>Design system and component library for a large product team.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="content-section">
+            <div class="container">
+                <h2>From Our Blog</h2>
+                <p>Fresh articles about frontend craftsmanship, accessibility, and performant UI patterns.</p>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Design Tokens 101</h3>
+                        <p>Learn how to scale design decisions with tokens for color, spacing, and typography.</p>
+                        <a href="#" class="btn-link">Read more</a>
+                    </article>
+                    <article class="card">
+                        <h3>Reducing Layout Shift</h3>
+                        <p>Techniques to avoid jank and improve perceived performance on mobile devices.</p>
+                        <a href="#" class="btn-link">Read more</a>
+                    </article>
+                    <article class="card">
+                        <h3>Micro-interactions that Delight</h3>
+                        <p>Small transitions and feedback loops that make interfaces feel alive.</p>
+                        <a href="#" class="btn-link">Read more</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section accent">
+            <div class="container">
+                <h2>Ready to Build?</h2>
+                <p>This implementation follows modern best practices for front-end development.</p>
+                <div class="contact-panel">
+                    <form id="contact-form" action="#" method="post">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" placeholder="Your name" required />
+
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your project"></textarea>
+
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                    <aside class="contact-info">
+                        <h3>Contact Info</h3>
+                        <p>Email: hello@prodigy.example</p>
+                        <p>Phone: +1 (555) 123-4567</p>
+                        <p>Location: Remote</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Prodigy WD. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
